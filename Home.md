@@ -28,6 +28,11 @@ Lastly, this mod adds an ultimate challenge in the form of a boss known as The A
 
 ![The Adversary.](https://cdn.modrinth.com/data/cached_images/bc58bc5e81bf5fd3203f33f827823e035974b4bf.png)
 
+### Compatibility
+* If the Better Combat mod is installed, certain items from this mod will have movesets from that mod.
+* If the [Iron's Spells And Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) mod is installed, certain items and armors from this mod will boost holy spell power. Additionally, the altar can be used to craft certain items from that mod at a cheaper price, but at the cost of virtue.
+* If the [Holyhell](https://www.curseforge.com/minecraft/mc-mods/holyhell) mod is installed, certain items from that mod can be crafted at an altar at a cheaper price, but at the cost of virtue.
+
 ### Credits
 * Several item textures in this mod were purchased via itch.io from the vendors [PixelTier](https://pixeltier.itch.io/) and [Glionox](https://glionox.itch.io/). 
 * The textures for the Hyssop, Madonna Lily, and Rose of Sharon flowers in this mod were created by [Anatevka](https://anatevka-xd.github.io/art/).
