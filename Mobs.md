@@ -21,3 +21,6 @@ In prehistoric times, a powerful beast ruled over all the others, pacifying them
 
 ## Clergic
 In prehistoric times, when the Sniffer still walked the earth, a small theropod known as the Clergic roamed in the dense jungles, hunting small prey and spitting venom at threats. By offering a turtle egg to an altar, you can see this holy beast for yourself. Wild Clergics will hunt chickens and rabbits when hungry, as well as becoming frightened of monsters, spitting holy venom at them which drains their health and inflicts a debilitating bane effect. Clergics can be tamed by feeding them raw chicken.
+
+# The Adversary
+The boss of this mod, the Adversary will test the player with a variety of attack patterns, switching from a melee-focused mode, to a ranged mode, to a mode where he summons fallen angel minions that will interfere with the fight. At certain points, he will become enraged, putting the player's durability to the test for a short time as he and a small army of minions chase the player down. Once the Adversary lies defeated, what will you do...? Does even he deserve redemption?
