@@ -29,3 +29,9 @@ The boss of this mod, the Adversary will test the player with a variety of attac
 By naming angels 'Star', 'Nebula', or 'Cosmic', you can cause them to take on an appearance reminiscent of celestial bodies. By naming them 'Fallen', 'Devil', or 'Demon', you can cause them to take on the appearance of those that fell alongside The Adversary.
 
 By naming the Clergic or Behemoth 'Primal', you can cause them to take on the original coloration they bore in the bygone age when their species still walked the earth.
+
+![Cosmic skins](https://cdn.modrinth.com/data/Y7zE3MQm/images/c0421c76fa752c3ec1ad8f11468128b220b4fef9.png)
+
+![Fallen skins](https://cdn.modrinth.com/data/Y7zE3MQm/images/751a443e0899ae60c31a8d929be82088f1fafece.png)
+
+![Primal beasts](https://cdn.modrinth.com/data/Y7zE3MQm/images/34deaf70cc7bb48503d32701b70db9b98cdda6ea.png)
