@@ -24,3 +24,8 @@ In prehistoric times, when the Sniffer still walked the earth, a small theropod 
 
 # The Adversary
 The boss of this mod, the Adversary will test the player with a variety of attack patterns, switching from a melee-focused mode, to a ranged mode, to a mode where he summons fallen angel minions that will interfere with the fight. At certain points, he will become enraged, putting the player's durability to the test for a short time as he and a small army of minions chase the player down. Once the Adversary lies defeated, what will you do...? Does even he deserve redemption?
+
+# Special Name Skins
+By naming angels 'Star', 'Nebula', or 'Cosmic', you can cause them to take on an appearance reminiscent of celestial bodies. By naming them 'Fallen', 'Devil', or 'Demon', you can cause them to take on the appearance of those that fell alongside The Adversary.
+
+By naming the Clergic or Behemoth 'Primal', you can cause them to take on the original coloration they bore in the bygone age when their species still walked the earth.
