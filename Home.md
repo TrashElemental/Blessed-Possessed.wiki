@@ -33,6 +33,7 @@ Lastly, this mod adds an ultimate challenge in the form of a boss known as The A
 * If the [Iron's Spells And Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) mod is installed, certain items and armors from this mod will boost holy spell power. Additionally, the altar can be used to craft certain items from that mod at a cheaper price, but at the cost of virtue.
 * If the [Holyhell](https://www.curseforge.com/minecraft/mc-mods/holyhell) mod is installed, certain items from that mod can be crafted at an altar at a cheaper price, but at the cost of virtue.
 * If the [Dye Depot](https://modrinth.com/mod/dye-depot) mod is installed, an additional 16 colors of Votives will be available.
+* If the [Curios](https://www.curseforge.com/minecraft/mc-mods/curios) mod is installed, certain items from this mod will be equippable in Curio slots.
 
 ### Credits
 * Several item textures in this mod were purchased via itch.io from the vendors [PixelTier](https://pixeltier.itch.io/) and [Glionox](https://glionox.itch.io/). 
