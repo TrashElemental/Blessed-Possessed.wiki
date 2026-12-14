@@ -23,10 +23,14 @@ Lastly, using divine power, you can resurrect two long extinct holy beasts from 
 ## Prayers
 This mod also adds a small spellcasting system in the form of prayer scrolls and an item called the Codex Principia. At an altar, various scrolls can be crafted that will allow you to have an instant effect on the world, such as growing nearby crops and breeding animals, healing you and your allies, or changing the weather. Prayers do not require any resource to cast, but their scrolls have a set durability. By inserting prayers into a Codex Principia by using them with the codex in your other hand, you can cast the prayers infinitely, but at the cost of virtue. Stored prayers can be cycled by shift-using the codex.
 
-## Boss
+## Bosses
 Lastly, this mod adds an ultimate challenge in the form of a boss known as The Adversary, a formidable challenge that will test your ability to react to a variety of situations and levels of aggression. To challenge The Adversary, craft a Forsaken Effigy at an altar, and interact with it.
 
 ![The Adversary.](https://cdn.modrinth.com/data/cached_images/bc58bc5e81bf5fd3203f33f827823e035974b4bf.png)
+
+And after you've defeated The Adversary, there's yet another final challenge that you can choose to take on. Using Seraphic Essence obtained from the Adversary, craft a Key to the Kingdom, and use it on a Forsaken Effigy, and…
+
+![The Four Archangels.](https://cdn.modrinth.com/data/Y7zE3MQm/images/13573b76874cbb5a91fe348b41589595564a2739.png)
 
 ### Compatibility
 * If the [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) mod is installed, certain items from this mod will have movesets from that mod.
