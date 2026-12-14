@@ -25,6 +25,13 @@ In prehistoric times, when the Sniffer still walked the earth, a small theropod 
 # The Adversary
 The boss of this mod, the Adversary will test the player with a variety of attack patterns, switching from a melee-focused mode, to a ranged mode, to a mode where he summons fallen angel minions that will interfere with the fight. At certain points, he will become enraged, putting the player's durability to the test for a short time as he and a small army of minions chase the player down. Once the Adversary lies defeated, what will you do...? Does even he deserve redemption?
 
+# The Four Archangels
+After defeating the Adversary, the ultimate challenge of this mod will become available, a face-off against the four archangels: Gabriel, Raphael, Uriel, and Michael. This challenging fight will test the player's diligence, fortitude, and wisdom, as you'll need to endure the onslaught of four powerful archangels, and decide which order to take them down in. 
+
+Together, the archangels form their own balanced party. Michael will chase you down and attack with his sword, periodically ramming you with his shield if you've put enough distance between yourselves. Uriel serves as a mage, covering the battlefield with smite beams and occasionally summoning doves that will chase and attack you. Gabriel keeps her distance with a bow, firing flechettes that inflict you with Bane, while also casting buffs on the party. Lastly, Raphael serves as the healer, healing the lowest health archangel and occasionally entering a prayer stance where she continually restores health to all archangels.
+
+The challenge against the four archangels is only a test, so if you fail, you don't have to worry about meeting your demise. If you do manage to succeed, however, you'll be rewarded with the Archangel Medallion, a powerful charm that will passively grant you Blessing III as long as it remains in your inventory.
+
 # Special Name Skins
 By naming angels 'Star', 'Nebula', or 'Cosmic', you can cause them to take on an appearance reminiscent of celestial bodies. By naming them 'Fallen', 'Devil', or 'Demon', you can cause them to take on the appearance of those that fell alongside The Adversary.
 
