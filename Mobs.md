@@ -13,6 +13,9 @@ The tank of the angelic legions, Powers can be entreated to follow you at an alt
 ## Ophanim
 The ranged attacker of the angelic armies. Ophanim can be persuaded to follow you at an altar, after which they will support you by locking on to an enemy and focusing it down with an unrelenting beam of holy light from its eye. In addition to this, the Ophanim has access to a few magical abilities, such as cursing enemies with negative effects, and calling down smiting beams of light to wipe enemies out.
 
+## Virtue
+The 'red mage' of the heavenly hosts you can summon. A Virtue can be recruited at an altar, after which she will support you with a mixture of offensive and supportive abilities. Her signature ability is summoning 2-4 doves, which will pursue targets, and she can also buff your party with the absorption effect, provide a small heal, or attack in melee with her rapier.
+
 ## Seraph
 Legend tells that the Adversary was once an angel as well, and if you play your cards right, you may see that for yourself. The seraph is a highly powerful jack of all trades, having a mix of abilities from all the angelic familiars, as well as the highest health of any of them. If the seraph should meet its end, it will drop a halo, which can be used on an altar to resummon it, at a hefty virtue cost.
 
